@@ -1,4 +1,4 @@
-# Vikash Kushwaha — MERN 3D Portfolio
+# Vikash Kushwaha — Data_Analytics 3D Portfolio
 
 A full-stack portfolio built with the MERN stack (MongoDB, Express, React, Node.js) plus Three.js for the animated 3D hero. All content is pulled from Vikash Kushwaha's resume.
 
